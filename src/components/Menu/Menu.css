@@ -1,0 +1,4 @@
+.nav-wrapper li .active {
+    background-color: rgba(114, 110, 110, 0.302);
+    font-weight: bold;
+}

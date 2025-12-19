@@ -1,0 +1,37 @@
+.TodoPage {
+    text-align: center;
+    margin-top: 50px;
+  }
+  
+  input {
+    padding: 8px;
+    margin-right: 10px;
+    width: 200px;
+  }
+  
+  button {
+    padding: 8px;
+    margin: 5px;
+    cursor: pointer;
+  }
+  
+  .todo-item {
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .completed {
+    text-decoration: line-through;
+    color: gray;
+  }
+  
+  .task-list {
+    margin-top: 20px;
+    text-align: left;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
